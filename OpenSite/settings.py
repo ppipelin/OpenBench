@@ -24,6 +24,10 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['*']
 
+CSRF_TRUSTED_ORIGINS = [
+  "https://bench.pipelin.fr",
+]
+
 HTML_MINIFY   = True
 APPEND_SLASH  = True
 
